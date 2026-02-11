@@ -5,6 +5,7 @@ import AnalyticsCard from './AnalyticsCard';
 const LimitCard = () => {
   return (
     <AnalyticsCard title="Left to spend">
+      {/* Price and Limits */}
       <View style={styles.textWrapper}>
         <View style={styles.limitRow}>
           <Text style={styles.mainValue}>£1,676</Text>
@@ -13,6 +14,7 @@ const LimitCard = () => {
         <Text style={styles.daysLeft}>12 days left</Text>
       </View>
 
+      {/* Custom Progress Bar using Views for pixel perfection */}
       <View style={styles.progressContainer}>
         <View style={styles.progressBarBackground}>
           <View style={[styles.progressBarFill, { width: '42%' }]} />
@@ -26,15 +28,14 @@ const styles = StyleSheet.create({
   textWrapper: {
     marginBottom: 10,
   },
+  limitRow: {
+    flexDirection: 'row',
+    alignItems: 'baseline',
+  },
   mainValue: {
     fontSize: 20,
     fontWeight: '700',
     color: '#1A1A1A',
-    marginBottom: 4,
-  },
-  limitRow: {
-    flexDirection: 'row',
-    alignItems: 'baseline',
   },
   subValue: {
     fontSize: 13,
@@ -47,21 +48,20 @@ const styles = StyleSheet.create({
     marginTop: 2,
   },
   progressContainer: {
-    height: 40,
-    justifyContent: 'flex-end',
-    paddingBottom: 5,
+    height: 12,
+    marginTop: 10,
+    marginBottom: 5,
   },
   progressBarBackground: {
-    height: 6,
+    flex: 1,
     backgroundColor: '#F0F2F5',
-    borderRadius: 3,
-    width: '100%',
+    borderRadius: 6,
     overflow: 'hidden',
   },
   progressBarFill: {
     height: '100%',
-    backgroundColor: '#007AFF',
-    borderRadius: 3,
+    backgroundColor: '#007AFF', // Standard iOS Blue or matching theme
+    borderRadius: 6,
   },
 });
 

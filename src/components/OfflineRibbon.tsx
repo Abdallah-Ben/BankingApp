@@ -1,7 +1,7 @@
 import React from 'react';
-import { View, Text, StyleSheet, SafeAreaView, Platform } from 'react-native';
+import { View, Text, StyleSheet, Platform } from 'react-native';
 import { useNetwork } from '../context/NetworkContext';
-
+import { SafeAreaView } from 'react-native-safe-area-context';
 const OfflineRibbon = () => {
   const { isConnected } = useNetwork();
 

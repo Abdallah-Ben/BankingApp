@@ -22,22 +22,22 @@ const SpentCard = () => {
       </View>
 
       <View style={styles.chartWrapper}>
-        {/* <BarChart
+        <BarChart
           data={barData}
           width={ANALYTICS_CARD_WIDTH - 32}
           height={40}
           barWidth={6}
           spacing={8}
-          roundedTop={3}
-          roundedBottom={3}
-          hideRules
-          hideYAxisText
-          hideAxesAndRules
+          barBorderRadius={3}
+          hideRules={true}
+          hideYAxisText={true}
+          hideAxesAndRules={true}
           yAxisThickness={0}
           xAxisThickness={0}
-          disablePress
+          disablePress={true}
           initialSpacing={0}
-        /> */}
+          noOfSections={1}
+        />
       </View>
     </AnalyticsCard>
   );
