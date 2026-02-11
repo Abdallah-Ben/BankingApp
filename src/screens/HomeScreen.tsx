@@ -3,6 +3,7 @@ import { StyleSheet, SafeAreaView, ScrollView } from 'react-native';
 import DashboardHeader from '../components/DashboardHeader';
 import CustomTabBar from '../components/CustomTabBar';
 import BalanceCard from '../components/BalanceCard';
+import AnalyticsSection from '../components/AnalyticsSection';
 
 const HomeScreen = () => {
   const tabs = ['Main', 'Cards', 'Savings', 'Investments'];
@@ -33,6 +34,8 @@ const HomeScreen = () => {
           onMore={() => console.log('More card pressed')}
           onSeeAll={() => console.log('See all pressed')}
         />
+
+        <AnalyticsSection />
       </ScrollView>
     </SafeAreaView>
   );
@@ -48,15 +51,6 @@ const styles = StyleSheet.create({
   },
   balanceCard: {
     marginBottom: 24,
-  },
-  contentContainer: {
-    paddingHorizontal: 20,
-    alignItems: 'center',
-    paddingBottom: 40,
-  },
-  text: {
-    fontSize: 20,
-    fontWeight: 'bold',
   },
 });
 
