@@ -59,12 +59,14 @@ BankingV3/
 ### Installation
 
 1. **Clone the repository:**
+
    ```bash
    git clone <repository-url>
    cd BankingV3
    ```
 
 2. **Install dependencies:**
+
    ```bash
    npm install
    ```
@@ -77,11 +79,13 @@ BankingV3/
 ### Running the App
 
 - **Start Metro Bundler:**
+
   ```bash
   npm start
   ```
 
 - **Run on iOS:**
+
   ```bash
   npm run ios
   ```
@@ -102,20 +106,6 @@ BankingV3/
   npm test
   ```
 
-## 🤝 Contribution Policies
-
-We welcome contributions to BankingV3! To ensure a smooth process, please follow these guidelines:
-
-1. **Fork the Project**: Create your own fork of the repository.
-2. **Feature Branches**: Create a branch for your feature or bug fix (`git checkout -b feature/AmazingFeature`).
-3. **Commit Messages**: Use clear, descriptive commit messages.
-4. **Code Style**: Adhere to the existing ESLint and Prettier configurations.
-5. **Testing**: Ensure that all existing tests pass and add new tests for any new features.
-6. **Submit a Pull Request**: Provide a detailed description of your changes in the PR.
-
-## 📄 License
-
-This project is private and for internal use only.
-
 ---
-Built with ❤️ by the BankingV3 Team.
+
+Built with ❤️ by Me Team.
