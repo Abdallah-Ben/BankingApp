@@ -1,97 +1,121 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# BankingV3 - Modern Fintech Mobile Application
 
-# Getting Started
+BankingV3 is a sophisticated React Native mobile application designed to provide a seamless and modern banking experience. Built with performance and user experience in mind, it features real-time analytics, account management, and a robust offline-first architecture.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## 🚀 Features
 
-## Step 1: Start Metro
+- **Personalized Dashboard**: A comprehensive view of your financial health with quick actions for adding money and making transfers.
+- **Advanced Analytics**: Detailed visualization of spending habits and budget limits using interactive charts.
+- **Tab-Based Navigation**: Intuitive navigation through Home, Analytics, Transfers, Rewards, and Apps.
+- **Offline Resilience**: Real-time network monitoring with an integrated `OfflineRibbon` to inform users of connectivity status.
+- **Custom UI Components**: Highly reusable components including Balance Cards, Analytics Cards, and custom Tab Bars.
+- **Dark Mode Support**: Adapts beautifully to system-wide dark mode settings.
+- **Cross-Platform**: Fully optimized for both iOS and Android.
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+## 🛠 Tech Stack
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+- **Framework**: [React Native](https://reactnative.dev/) (v0.83.1)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
+- **Navigation**: [React Navigation](https://reactnavigation.org/)
+- **State Management**: React Context API (Network State)
+- **Charts**: [React Native Gifted Charts](https://github.com/Abhinandan-Kushwaha/react-native-gifted-charts)
+- **Icons**: [React Native Vector Icons](https://github.com/oblador/react-native-vector-icons) (Feather icons)
+- **Styling**: React Native StyleSheet & [React Native Linear Gradient](https://github.com/react-native-linear-gradient/react-native-linear-gradient)
 
-```sh
-# Using npm
-npm start
+## 📁 Project Structure
 
-# OR using Yarn
-yarn start
+```text
+BankingV3/
+├── android/              # Android native project files
+├── ios/                  # iOS native project files (CocoaPods)
+├── assets/               # Static assets (images, fonts)
+├── src/
+│   ├── components/       # Reusable UI components
+│   │   ├── AnalyticsCard.tsx
+│   │   ├── BalanceCard.tsx
+│   │   ├── OfflineRibbon.tsx
+│   │   └── ...
+│   ├── context/          # React Context providers (e.g., NetworkContext)
+│   ├── navigation/       # Navigation configuration (TabNavigator)
+│   └── screens/          # Main application screens
+│       ├── HomeScreen.tsx
+│       ├── AnalyticsScreen.tsx
+│       └── ...
+├── __tests__/            # Unit and integration tests
+├── App.tsx               # Application entry point
+├── index.js              # Registry entry point
+└── package.json          # Project dependencies and scripts
 ```
 
-## Step 2: Build and run your app
+## ⚙️ Getting Started
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+### Prerequisites
 
-### Android
+- **Node.js**: >= 20.x
+- **React Native CLI**: [Installation Guide](https://reactnative.dev/docs/environment-setup)
+- **iOS**: macOS with Xcode installed and CocoaPods (`sudo gem install cocoapods`)
+- **Android**: Android Studio and Android SDK configured
 
-```sh
-# Using npm
-npm run android
+### Installation
 
-# OR using Yarn
-yarn android
-```
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd BankingV3
+   ```
 
-### iOS
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+3. **Install iOS Pods:**
+   ```bash
+   cd ios && pod install && cd ..
+   ```
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+### Running the App
 
-```sh
-bundle install
-```
+- **Start Metro Bundler:**
+  ```bash
+  npm start
+  ```
 
-Then, and every time you update your native dependencies, run:
+- **Run on iOS:**
+  ```bash
+  npm run ios
+  ```
 
-```sh
-bundle exec pod install
-```
+- **Run on Android:**
+  ```bash
+  npm run android
+  ```
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+## 🧪 Development & Testing
 
-```sh
-# Using npm
-npm run ios
+- **Linting**: Keep the code clean using ESLint.
+  ```bash
+  npm run lint
+  ```
+- **Testing**: Run unit tests using Jest.
+  ```bash
+  npm test
+  ```
 
-# OR using Yarn
-yarn ios
-```
+## 🤝 Contribution Policies
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+We welcome contributions to BankingV3! To ensure a smooth process, please follow these guidelines:
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+1. **Fork the Project**: Create your own fork of the repository.
+2. **Feature Branches**: Create a branch for your feature or bug fix (`git checkout -b feature/AmazingFeature`).
+3. **Commit Messages**: Use clear, descriptive commit messages.
+4. **Code Style**: Adhere to the existing ESLint and Prettier configurations.
+5. **Testing**: Ensure that all existing tests pass and add new tests for any new features.
+6. **Submit a Pull Request**: Provide a detailed description of your changes in the PR.
 
-## Step 3: Modify your app
+## 📄 License
 
-Now that you have successfully run the app, let's make changes!
+This project is private and for internal use only.
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
-
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
-
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+---
+Built with ❤️ by the BankingV3 Team.
