@@ -11,7 +11,10 @@ const TabNavigator = () => {
       <Tab.Screen 
         name="Home" 
         component={HomeScreen} 
-        options={{ title: 'Home' }}
+        options={{ 
+          title: 'Home',
+          headerShown: false 
+        }}
       />
       <Tab.Screen 
         name="Settings" 

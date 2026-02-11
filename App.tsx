@@ -9,7 +9,12 @@ import React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { StatusBar, useColorScheme } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { enableScreens } from 'react-native-screens';
 import TabNavigator from './src/navigation/TabNavigator';
+
+// Disable native screens to avoid unimplemented native component errors
+// when the native module isn't linked in the current build.
+enableScreens(false);
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
