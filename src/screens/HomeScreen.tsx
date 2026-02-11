@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { View, Text, StyleSheet, SafeAreaView, ScrollView } from 'react-native';
+import { StyleSheet, SafeAreaView, ScrollView } from 'react-native';
 import DashboardHeader from '../components/DashboardHeader';
 import CustomTabBar from '../components/CustomTabBar';
 import BalanceCard from '../components/BalanceCard';
@@ -10,7 +10,7 @@ const HomeScreen = () => {
 
   return (
     <SafeAreaView style={styles.safeArea}>
-      <DashboardHeader 
+      <DashboardHeader
         hasNotification={true}
         onAvatarPress={() => console.log('Avatar pressed')}
         onTrendPress={() => console.log('Trend pressed')}
@@ -18,25 +18,21 @@ const HomeScreen = () => {
         onBellPress={() => console.log('Bell pressed')}
       />
       <ScrollView showsVerticalScrollIndicator={false}>
-        <CustomTabBar 
+        <CustomTabBar
           tabs={tabs}
           activeTab={activeTab}
           onTabPress={setActiveTab}
           onMorePress={() => console.log('More pressed')}
           style={styles.tabBar}
         />
-        
-        <BalanceCard 
+
+        <BalanceCard
           style={styles.balanceCard}
           onAddMoney={() => console.log('Add money pressed')}
           onSend={() => console.log('Send pressed')}
           onMore={() => console.log('More card pressed')}
           onSeeAll={() => console.log('See all pressed')}
         />
-
-        <View style={styles.contentContainer}>
-          <Text style={styles.text}>Welcome to BankingV3 Home</Text>
-        </View>
       </ScrollView>
     </SafeAreaView>
   );
